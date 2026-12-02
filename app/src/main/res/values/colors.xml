@@ -2,9 +2,10 @@
 <resources>
     <color name="ic_launcher_background">#183B63</color>
     <color name="primary_blue">#183B63</color>
-    <color name="primary_blue_dark">#112B49</color>
-    <color name="accent_teal">#148A84</color>
-    <color name="screen_background">#F5F7FA</color>
+    <color name="primary_blue_dark">#102B49</color>
+    <color name="accent_teal">#3F8F82</color>
+    <color name="cream_background">#F7F5EF</color>
+    <color name="screen_background">#F7F5EF</color>
     <color name="card_surface">#FFFFFF</color>
     <color name="text_primary">#1D2D40</color>
     <color name="text_secondary">#6B7888</color>
@@ -16,4 +17,18 @@
     <color name="cover_teal">#27837D</color>
     <color name="cover_coral">#C87962</color>
     <color name="nav_inactive">#8995A3</color>
+    <color name="category_blue">#315F82</color>
+    <color name="category_teal">#397D75</color>
+    <color name="category_gold">#A97D42</color>
+    <color name="category_violet">#706A9D</color>
+    <color name="category_coral">#A95F52</color>
+    <color name="category_green">#58795C</color>
+    <color name="category_navy">#294967</color>
+    <color name="category_plum">#875C78</color>
+    <color name="cream_accent">#EEE8D9</color>
+    <color name="soft_blue">#E8EFF5</color>
+    <color name="soft_teal">#E6F0ED</color>
+    <color name="soft_gold">#F4EDDF</color>
+    <color name="soft_coral">#F4E9E4</color>
+    <color name="white">#FFFFFF</color>
 </resources>

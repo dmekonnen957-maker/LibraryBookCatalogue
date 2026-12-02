@@ -2,18 +2,107 @@
 <resources>
     <string name="app_name">Library Catalogue</string>
     <string name="home_app_title">Library Catalogue</string>
-    <string name="welcome_message">Welcome to University Library</string>
-    <string name="welcome_subtitle">Discover your next great read.</string>
-    <string name="search_hint">Search books by title or author</string>
-    <string name="book_categories">Book Categories</string>
-    <string name="popular_books">Popular Books</string>
+    <string name="welcome_message">Welcome to Your University Library</string>
+    <string name="welcome_subtitle">A world of knowledge, waiting for you.</string>
+    <string name="search_hint">Search books, authors, subjects</string>
+    <string name="book_categories">Explore by category</string>
+    <string name="popular_books">Popular books</string>
     <string name="category_computer_science">Computer Science</string>
     <string name="category_mathematics">Mathematics</string>
     <string name="category_programming">Programming</string>
     <string name="category_networking">Networking</string>
     <string name="category_database">Database</string>
     <string name="navigation_home">Home</string>
+    <string name="navigation_categories">Categories</string>
     <string name="navigation_favourites">Favourites</string>
+    <string name="navigation_settings">Settings</string>
+    <string name="featured_book">FEATURED BOOK</string>
+    <string name="featured_title">The Art of Computer Programming</string>
+    <string name="featured_author">Donald E. Knuth</string>
+    <string name="recently_added">Recently added</string>
+    <string name="view_all">View all</string>
+    <string name="catalogue_title">Book Catalogue</string>
+    <string name="catalogue_subtitle">Browse all books in the university collection</string>
+    <string name="back_to_home">Back to home</string>
+    <string name="category_title">Categories</string>
+    <string name="category_subtitle">Find your next area of discovery</string>
+    <string name="create_category">Create category</string>
+    <string name="create_category_button">+ Create Category</string>
+    <string name="edit_category">Edit category</string>
+    <string name="category_name">Category name</string>
+    <string name="background_color">Background color</string>
+    <string name="background_illustration">Background illustration</string>
+    <string name="category_name_required">Please enter a category name</string>
+    <string name="cancel">Cancel</string>
+    <string name="create">Create</string>
+    <string name="save">Save</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="delete_category">Delete category?</string>
+    <string name="delete_category_confirmation">Remove “%1$s” from your categories?</string>
+    <string name="book_count_placeholder">books</string>
+    <plurals name="book_count">
+        <item quantity="one">%d book</item>
+        <item quantity="other">%d books</item>
+    </plurals>
+    <string name="favourites_title">My Favourites</string>
+    <string name="empty_favourites_title">Your reading list is waiting</string>
+    <string name="empty_favourites_message">Books you save as favourites will appear here.</string>
+    <string name="settings_title">Settings</string>
+    <string name="profile_name">Alex Morgan</string>
+    <string name="profile_email">alex.morgan@university.edu</string>
+    <string name="edit_profile">Edit profile</string>
+    <string name="appearance">Appearance</string>
+    <string name="light_mode">Light mode</string>
+    <string name="dark_mode">Dark mode</string>
+    <string name="preferences">Preferences</string>
+    <string name="notifications">Notifications</string>
+    <string name="language">Language</string>
+    <string name="about_section">About</string>
+    <string name="about_title">About Library Catalogue</string>
+    <string name="about_message">A thoughtful space to discover and keep track of books in your university library.</string>
+    <string name="app_version">App version 1.0.0</string>
+    <string name="help_title">Help &amp; Support</string>
+    <string name="help_message">For library assistance, please contact your university library team.</string>
+    <string name="privacy_title">Privacy Policy</string>
+    <string name="privacy_message">This demo keeps profile and category changes on this device for the current app session.</string>
+    <string name="got_it">Got it</string>
+    <string name="search_coming_soon">Book search will be available soon</string>
+    <string name="no_new_notifications">You’re all caught up</string>
+    <string name="notifications_on">Notifications enabled</string>
+    <string name="notifications_off">Notifications disabled</string>
+    <string name="profile_saved_placeholder">Profile changes are a UI preview</string>
+    <string name="book_database_systems">Database System Concepts</string>
+    <string name="author_database_systems">Abraham Silberschatz et al.</string>
+    <string name="cover_description">Book cover illustration</string>
+    <string name="favourite_toggle_description">Toggle favourite</string>
+    <string name="favourite_added">Added to favourites</string>
+    <string name="favourite_removed">Removed from favourites</string>
+    <string name="category_illustration_description">Category illustration</string>
+    <string name="avatar_description">Profile avatar</string>
+    <string name="notification_description">Notifications</string>
+    <string name="appearance_setting">Appearance</string>
+    <string name="version_number">1.0.0</string>
+    <string-array name="default_categories">
+        <item>Computer Science</item>
+        <item>Programming</item>
+        <item>Mathematics</item>
+        <item>Networking</item>
+        <item>Database</item>
+        <item>Artificial Intelligence</item>
+        <item>Engineering</item>
+        <item>Business</item>
+    </string-array>
+    <string-array name="languages">
+        <item>English</item>
+        <item>Amharic</item>
+        <item>French</item>
+        <item>Spanish</item>
+    </string-array>
+    <string-array name="appearance_options">
+        <item>Light mode</item>
+        <item>Dark mode</item>
+    </string-array>
     <string name="book_clean_code">Clean Code</string>
     <string name="author_robert_martin">Robert C. Martin</string>
     <string name="book_design_patterns">Design Patterns</string>
